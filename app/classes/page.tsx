@@ -87,9 +87,9 @@ const classes: ClassItem[] = [
     image: '/banners/amc8.png',
     isInPerson: false,
     description: 'Prepare for the AMC 8 with focused instruction in problem-solving strategies, number theory, geometry, algebra, counting, and probability. Students will build speed, accuracy, and confidence through challenging practice problems modeled after the AMC 8.',
-    instructors: 'Kevin Liu, Rahul Vinoth, Jatin Takkoli',
+    instructors: 'Kevin Liu, Taran Jadiyaver, Jatin Takkoli, Gavin Peng',
     signUpLink: 'https://docs.google.com/forms/d/e/1FAIpQLSeWh3R7U5__Jd5XHizQgp4dnxnJttpOwbslN96PYimADCRefQ/viewform',
-    time: 'Session is currently PAUSED',
+    time: 'Sundays, 6:00 - 7:30 PM CST',
     grades: [4, 7],
   },
 /*  {
