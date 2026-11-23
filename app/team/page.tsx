@@ -146,7 +146,7 @@ const MeetTheTeamPage: React.FC = () => {
                 },
                 {
                     subcategory: "AMC 8 Prep",
-                    members: [member("Jatin Takkoli"), member("Kevin Liu"), member("Rahul Vinoth"), member("Taran Jadiyaver")]
+                    members: [member("Jatin Takkoli"), member("Kevin Liu"), member("Gavin Peng"), member("Taran Jadiyaver")]
                 }
             ]
         },
