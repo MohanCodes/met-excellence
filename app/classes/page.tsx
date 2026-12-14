@@ -49,7 +49,7 @@ const classes: ClassItem[] = [
     grades: [1, 8],
     moreInfoLink: '/classes/chess',
     announcement: {
-      text: 'Chess Tournament on Sunday, December 6!',
+      text: 'Chess Tournament coming soon!',
       linkText: 'Fill out the interest form',
       href: 'https://forms.gle/tTUHEU8vMLPoMMwL7',
     },
