@@ -138,11 +138,10 @@ const MeetTheTeamPage: React.FC = () => {
                 {
                     subcategory: "UMTYMP Prep",
                     members: [
-                        member("Aarav Sandip"),
                         member("Aatman Bhatt"),
                         member("Ethan Zou"),
-                        member("Taran Jadiyaver"),
-                        member("Vishnu Chandrashekar"),
+                        member("Calvin Lam"),
+                        member("Vatsal Sharma"),
                     ]
                 },
                 {
@@ -156,7 +155,7 @@ const MeetTheTeamPage: React.FC = () => {
             subcategories: [
                 {
                     subcategory: "UMTYMP",
-                    members: [member("Calvin Lam"), member("Vatsal Sharma")]
+                    members: [member("Vishnu Chandrashekar"), member("Aarav Sandip"), member("Arnav Hasti")]
                 },
                 {
                     subcategory: "Physics",
