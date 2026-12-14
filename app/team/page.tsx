@@ -62,6 +62,7 @@ const TeamMemberComponent: React.FC<TeamMember> = ({ name, role, tutorOf, imageU
 const headshots: Record<string, string> = {
     "Aarav Sandip": "/team/aarav_sandip.jpg",
     "Aaron Zou": "/team/aaron_zou.png",
+    "Aarush Jha": "team/aarush_jha.jpg",
     "Aatman Bhatt": "/team/aatman_bhatt.png",
     "Aditya Nair": "/team/aditya_nair.png",
     "Anishk Nag": "/team/anishk_nag.png",
@@ -146,7 +147,7 @@ const MeetTheTeamPage: React.FC = () => {
                 },
                 {
                     subcategory: "AMC 8 Prep",
-                    members: [member("Jatin Takkoli"), member("Kevin Liu"), member("Gavin Peng"), member("Taran Jadiyaver")]
+                    members: [member("Jatin Takkoli"), member("Aarush Jha")]
                 }
             ]
         },
